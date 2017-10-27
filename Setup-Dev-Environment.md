@@ -27,3 +27,18 @@ export PATH
 
 # Setup Guide
 
+1. Download VSCode.
+
+     VSCode is a great text editor with excellent support for typescript due to its incredible autocompletion with intellisense. VSCode can be [downloaded here](https://code.visualstudio.com/download).
+
+1. Install TSLint for VSCode.
+
+     Once VSCode is installed, install the TSLint extension. (Just search "TSLint" in the extensions panel). This will allow you to correct style errors as you code, speeding up development.
+
+1. Clone the repository.
+
+     Run `git clone https://github.com/CPSECapstone/LilBobbyTables-MyCRT.git` This will download all of the source code onto your machine.
+
+1. Run the bootstrap script.
+
+     cd into the repository and run the bootstrap.sh script in the scripts folder. This will automatically install the dependencies and build all of the modules.
