@@ -32,13 +32,20 @@ export PATH
 
      VSCode is a great text editor with excellent support for typescript due to its incredible autocompletion with intellisense. VSCode can be [downloaded here](https://code.visualstudio.com/download).
 
-1. Install TSLint for VSCode.
+1. Install VSCode Extensions
 
-     Once VSCode is installed, install the TSLint extension. (Just search "TSLint" in the extensions panel). This will allow you to correct style errors as you code, speeding up development.
+     Search the extension names in VSCode's extension panel and they should come up.
+
+     - TSLint: show linter errors in the editor
+     - mssql: .sql language support
 
 1. Clone the repository.
 
      Run `git clone https://github.com/CPSECapstone/LilBobbyTables-MyCRT.git` This will download all of the source code onto your machine.
+
+1. Make sure MySQL server is running. 
+
+     Go to System Preferences > MySQL and click "Start MySQL Server" if it is not already started.
 
 1. Run the bootstrap script.
 
