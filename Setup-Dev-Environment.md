@@ -37,7 +37,6 @@ export PATH
      Search the extension names in VSCode's extension panel and they should come up.
 
      - TSLint: show linter errors in the editor
-     - mssql: .sql language support
 
 1. Clone the repository.
 
