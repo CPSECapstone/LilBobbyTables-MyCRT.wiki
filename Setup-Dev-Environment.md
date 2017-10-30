@@ -9,6 +9,7 @@ Feel free to use whatever tools you'd like as long as they can meet these requir
 |:---------|:--------|:-------------|:------------|
 | NodeJS | >= 8.0.0 | [choose your environment or package manager](https://nodejs.org/en/download/package-manager/) | NodeJS is the javascript runtime that we will be using since it has support for client and server code. Check by running `node --version` |
 | npm | >= 5.0.0 | pre-installed with NodeJS | npm is a package manager that we will use (kinda like maven from Java or pip from Python). Check by running `npm --version`. You can learn more on the [npm documentation](https://docs.npmjs.com/getting-started/what-is-npm) |
+| MySQL | >= 5.7.0 | Download and install the [community server](https://dev.mysql.com/downloads/mysql/) | Having MySQL installed locally will allow code to be tested without using AWS |
 
 ## Environment
 
