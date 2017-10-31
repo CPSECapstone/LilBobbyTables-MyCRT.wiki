@@ -1,0 +1,3 @@
+in progress... 
+
+for now, run `node ./dist/main.js` from within the service directory
