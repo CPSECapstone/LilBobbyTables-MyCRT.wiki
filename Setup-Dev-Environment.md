@@ -44,7 +44,7 @@ export PATH
 
 1. Make sure MySQL server is running. 
 
-     Go to System Preferences > MySQL and click "Start MySQL Server" if it is not already started.
+     On Mac: Go to System Preferences > MySQL and click "Start MySQL Server" if it is not already started.
 
 1. Run the bootstrap script.
 
