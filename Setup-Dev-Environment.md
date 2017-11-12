@@ -23,6 +23,11 @@ PATH="./node_modules/.bin:${PATH}"
 export PATH
 ```
 
+If you are using fish instead of bash, please run this command instead of adding to your `~/.bashrc` or `~/.bash_profile`.
+
+```
+set PATH $PATH ./node_modules/.bin
+```
 ---
 
 
@@ -40,6 +45,8 @@ export PATH
 
 1. Clone the repository.
 
+     *WARNING: Before you clone make sure that your directory path does not contain spaces*
+
      Run `git clone https://github.com/CPSECapstone/LilBobbyTables-MyCRT.git` This will download all of the source code onto your machine.
 
 1. Make sure MySQL server is running. 
@@ -49,3 +56,8 @@ export PATH
 1. Run the bootstrap script.
 
      cd into the repository and run the bootstrap.sh script in the scripts folder. This will automatically install the dependencies and build all of the modules.
+
+     ```
+     cd LilBobbyTables-MyCRT
+     ./scripts/bootstrap.sh
+     ```
