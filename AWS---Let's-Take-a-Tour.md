@@ -39,6 +39,7 @@ Good stuff! Moving on...
 #### Log on to Our Cloud
 >If you read the dictionary, you'd know what an ec2 instance is. Now you're about to jump onto the ec2 I created for our project. Of course, my ec2 instance doesn't just let anyone log on. You need a key. Go to our slack channel and download the ec2rdskey.pem file on the #random channel. Leave it in the `~/Downloads` folder. Now follow this command.
 ```sh
+$ chmod 600 ~/Downloads/ec2rdskey.pem
 $ ssh -i ~/Downloads/ec2rdskey.pem ec2-user@ec2-13-58-9-182.us-east-2.compute.amazonaws.com
 ```
 ...and that's it. You should see a new prompt as follows. Run a `pwd` command.
