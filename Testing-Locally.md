@@ -15,5 +15,6 @@ grunt test-common
 
 To build and run all tests for all modules, run `grunt build_and_test`
 
-There is not currently a way to "watch" typescript files as is done when developing, so each time the test code is changed, it needs to be re-compiled before the tests are run.
+For more information, check the [Grunt Testing Tasks](https://github.com/CPSECapstone/LilBobbyTables-MyCRT/wiki/Grunt-Tasks#testing)
 
+There is not currently a way to "watch" typescript files as is done when developing, so each time the test code is changed, it needs to be re-compiled before the tests are run.
