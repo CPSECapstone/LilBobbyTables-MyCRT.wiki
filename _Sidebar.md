@@ -6,6 +6,8 @@ Documentation and Guides for MyCRT developers.
 
 [Running For Development](Running-For-Development)
 
+[Testing Locally](Testing-Locally)
+
 # AWS
 
 [AWS Tour](AWS---Let's-Take-a-Tour)
