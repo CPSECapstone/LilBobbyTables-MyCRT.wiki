@@ -41,6 +41,7 @@ Allows performing both linting and compiling as single tasks.
 |----:|:-----|
 | `test-MODULE` | Run all tests for a specific module. |
 | `test` | Run all tests for all modules. |
+| `build_and_test-MODULE` | First, build the module with tests, then run all tests for the module. |
 | `build_and_test` | First, build all modules with their tests, then run all tests for all modules. |
 
 # Development
