@@ -1,3 +1,7 @@
+# Documentation
+
+[REST API](REST-Documentation)
+
 # Developers
 
 Documentation and Guides for MyCRT developers.
