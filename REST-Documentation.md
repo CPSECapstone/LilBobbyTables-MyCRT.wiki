@@ -9,7 +9,17 @@
 
       `POST`
 
-         The post documentation goes here.
+         To post a capture, the body of the request must have 3 attributes: name, start, and end.
+         * `name` is a string identifier for the capture
+         * `start` is a date time in the format "YYYY-MM-DD HH:MM:SS". This specifies when the capture should begin. It isn't functional at the moment but a start date is still required.
+         * `end` is a date time in the format "YYYY-MM-DD HH:MM:SS". This specifies when the capture should end. It isn't functional at the moment. It is not required and may be replaced with null if opting not to submit an end date.
+         ```
+         {
+            name: "myCapture1",
+            start: "2017-11-02 12:00:00",
+            end: null
+         }
+         ```
 
    * `/capture/:id`
 
