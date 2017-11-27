@@ -31,4 +31,9 @@
 
             The put documentation goes here.
 
+      * `/capture/:id/stop`
+
+         `POST`
+            To stop a capture, just replace the request parameter `:id` with a valid id and an empty body. The result of stopping a capture is a capture log written to S3.
+
 2. `/replay`
