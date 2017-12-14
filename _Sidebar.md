@@ -2,6 +2,8 @@
 
 [REST API](REST-Documentation)
 
+[Architecture Overview](https://github.com/CPSECapstone/LilBobbyTables-MyCRT/wiki/Architecture-Overview)
+
 # Developers
 
 Documentation and Guides for MyCRT developers.
