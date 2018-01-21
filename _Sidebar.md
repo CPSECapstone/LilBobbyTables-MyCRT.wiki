@@ -4,6 +4,8 @@
 
 [Architecture Overview](https://github.com/CPSECapstone/LilBobbyTables-MyCRT/wiki/Architecture-Overview)
 
+[S3 Storage Schema](S3-File-Storage-Schema)
+
 # Developers
 
 Documentation and Guides for MyCRT developers.
