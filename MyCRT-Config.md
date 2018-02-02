@@ -1,5 +1,3 @@
-# MyCRT Config
-
 The config file for the MyCRT service is located at
 `service/mycrt.config.json`. The file is loaded in by
 `service/src/settings.ts`.
