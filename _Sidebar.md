@@ -10,9 +10,9 @@
 
 # Developers
 
-Documentation and Guides for MyCRT developers.
-
 [Setup Dev Environment](Setup-Dev-Environment)
+
+[MyCRT Config](MyCRT-Config)
 
 [NPM Module Structure](Module-Structure)
 
