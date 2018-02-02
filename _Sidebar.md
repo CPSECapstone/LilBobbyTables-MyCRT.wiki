@@ -1,5 +1,7 @@
 # Documentation
 
+[Running Capture and Replay Subprocesses](Subprocesses)
+
 [REST API](REST-Documentation)
 
 [Architecture Overview](https://github.com/CPSECapstone/LilBobbyTables-MyCRT/wiki/Architecture-Overview)
