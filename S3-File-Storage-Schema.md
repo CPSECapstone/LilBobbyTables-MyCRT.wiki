@@ -16,13 +16,13 @@ There may be an additional file for each capture/replay that represents a work-i
 ```
 lil-test-environment
 |
-+-- capture 0                <-- this is a completed capture
-|   |
++-- capture0                <-- this is a completed capture
+|  |
 |   +-- workload.json
 |   |
 |   +-- metrics.json
 |
-+-- capture 1                <-- this is an in-progress capture
++-- capture1                <-- this is an in-progress capture
 |   |
 |   +-- workload.json
 |   |
@@ -46,15 +46,15 @@ lil-test-environment
 |   |   |
 |   |   +-- memory-1517725255.json
 |
-+-- replay 0                 <-- this is a completed replay
++-- replay0                 <-- this is a completed replay
 |   |
 |   +-- metrics.json
 |
-+-- replay 1                 <-- this is a completed replay
++-- replay1                 <-- this is a completed replay
 |   |
 |   +-- metrics.json
 |
-+-- replay 2                 <-- this is an in-progress replay
++-- replay2                 <-- this is an in-progress replay
 |   |
 |   +-- metrics-1517725254.json
 |   |
