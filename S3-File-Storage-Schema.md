@@ -30,21 +30,13 @@ lil-test-environment
 |   |
 |   +-- depot
 |   |   |
-|   |   +-- cpu-1517725252.json
+|   |   +-- metrics-1517725252.json
 |   |   |
-|   |   +-- cpu-1517725253.json
+|   |   +-- metrics-1517725253.json
 |   |   |
-|   |   +-- cpu-1517725254.json
+|   |   +-- metrics-1517725254.json
 |   |   |
-|   |   +-- cpu-1517725255.json
-|   |   |
-|   |   +-- memory-1517725252.json
-|   |   |
-|   |   +-- memory-1517725253.json
-|   |   |
-|   |   +-- memory-1517725254.json
-|   |   |
-|   |   +-- memory-1517725255.json
+|   |   +-- metrics-1517725255.json
 |
 +-- replay0                 <-- this is a completed replay
 |   |
@@ -60,19 +52,11 @@ lil-test-environment
 |   |
 |   +-- depot
 |   |   |
-|   |   +-- cpu-1517725252.json
+|   |   +-- metrics-1517725252.json
 |   |   |
-|   |   +-- cpu-1517725253.json
+|   |   +-- metrics-1517725253.json
 |   |   |
-|   |   +-- cpu-1517725254.json
+|   |   +-- metrics-1517725254.json
 |   |   |
-|   |   +-- cpu-1517725255.json
-|   |   |
-|   |   +-- memory-1517725252.json
-|   |   |
-|   |   +-- memory-1517725253.json
-|   |   |
-|   |   +-- memory-1517725254.json
-|   |   |
-|   |   +-- memory-1517725255.json
+|   |   +-- metrics-1517725255.json
 ```
