@@ -21,9 +21,16 @@ The config file for the MyCRT service is located at
 
    },
 
-   // Configure how replays are performed (Not Functional Yet)
+   // Configure how replays are performed
    "replays": {
+
+      // Replays are run in "mock" mode, this means that
+      // they don't talk to AWS at all. Helpful for testing
       "mock": true,
+
+      // The Replay loop interval in ms. This is how frequently
+      // RDS logs and CloudWatch metrics will be gathered and
+      // processed.
       "interval": 2000
    }
 
