@@ -17,7 +17,11 @@ The config file for the MyCRT service is located at
       // The Capture loop interval in ms. This is how frequently
       // RDS logs and CloudWatch metrics will be gathered and
       // processed.
-      "interval": 2000
+      "interval": 2000,
+
+      // The amount of time to overlap loop interval in ms. This
+      // should be less than the interval.
+      "intervalOverlap": 200,
 
    },
 
@@ -31,7 +35,12 @@ The config file for the MyCRT service is located at
       // The Replay loop interval in ms. This is how frequently
       // RDS logs and CloudWatch metrics will be gathered and
       // processed.
-      "interval": 2000
+      "interval": 2000,
+
+      // The amount of time to overlap loop interval in ms. This
+      // should be less than the interval.
+      "intervalOverlap": 200,
+
    }
 
 }
