@@ -22,6 +22,8 @@
 
 [Grunt Tasks](Grunt-Tasks)
 
+[SonarQube Setup](SonarQube)
+
 # AWS
 
 [AWS Tour](AWS---Let's-Take-a-Tour)
